@@ -28,3 +28,13 @@ public class Solution extends GuessGame {
         return 0;
     }
 }
+
+/*
+
+Binary Search: Start with left = 1 and right = n, calculate mid = left + (right - left) / 2 to avoid integer overflow and TLE.
+
+
+
+Guess API: If guess(mid) == -1, move right = mid - 1; if guess(mid) == 1, move left = mid + 1; if guess(mid) == 0, return mid.
+
+*/
