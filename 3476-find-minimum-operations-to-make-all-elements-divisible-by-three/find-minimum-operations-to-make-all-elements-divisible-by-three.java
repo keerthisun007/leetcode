@@ -1,7 +1,6 @@
 class Solution {
     public int minimumOperations(int[] nums) {
         int count = 0;
-        Arrays.sort(nums);
         for (int k : nums) {
             if (k % 3 == 0) {
                 continue;
@@ -24,3 +23,12 @@ class Solution {
         return count;
     }
 }
+
+/*
+Traverse the array and skip elements that are already divisible by 3.
+
+For non-divisible elements, check k - 1 and k + 1 using separate variables without modifying the original value of k.
+
+Increment count whenever either operation makes the element divisible by 3, and return the total minimum operations.
+
+*/
