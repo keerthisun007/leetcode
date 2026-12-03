@@ -13,6 +13,6 @@ class Solution {
        }
 // Removes [, ], and commas
 String result = String.join(" ", keerthi);
-
+// String.join converts list into string
 return result;
     }}
