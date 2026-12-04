@@ -19,3 +19,12 @@ class Solution {
         return letters[left];
     }
 }
+
+/*
+Move pointers, don't return inside the loop: If letters[mid] <= target, move left = mid + 1; otherwise, move right = mid - 1.
+
+Find the boundary, not the target: After binary search ends, left points to the first character strictly greater than the target, if one exists.
+
+Handle circular behavior after the loop: If left == letters.length, return letters[0]; otherwise, return letters[left].
+
+*/
