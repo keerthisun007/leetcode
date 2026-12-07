@@ -25,3 +25,12 @@ class Solution {
         return -1;
     }
 }
+
+/*
+Identify the sorted half: Use nums[left] <= nums[mid] to identify the sorted left half; otherwise, the right half is sorted.
+
+Check both boundaries: If the target lies within the sorted half's range, search that half; otherwise, search the opposite half. Never decide direction using nums[mid] alone.
+
+Handle boundaries correctly: Use while (left <= right), return mid when found, and -1 otherwise. Prefer if-else for checking the two halves to avoid unnecessary checks after updating pointers.
+
+*/
