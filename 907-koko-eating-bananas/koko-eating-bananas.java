@@ -15,7 +15,7 @@ class Solution {
             if (hour <= h) {
                 right = mid - 1;
             }
-            if (hour > h) {
+else{
                 left = mid + 1;
             }
         }
