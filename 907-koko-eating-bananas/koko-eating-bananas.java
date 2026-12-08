@@ -24,6 +24,8 @@ class Solution {
 }
 
 /*
+//minimum given in question....
+
 Search space: Set left = 1 and right = max(piles) because we are searching for the minimum eating speed, not an array element.
 
 Calculate total hours: Use ceiling division (quotient + 1 if remainder exists), accumulate using hour += instead of =, and use long to prevent overflow.
