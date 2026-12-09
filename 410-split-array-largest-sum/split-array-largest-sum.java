@@ -32,3 +32,11 @@ class Solution {
     }
 }
     
+/*
+same as 1011
+1. Search space: Binary search is performed on possible sums, not indices; left = max(nums) and right = sum(nums) because k represents the required number of subarrays.
+
+2. Counting subarrays: Start with count = 1 and sum = 0; whenever sum > mid, increment count and reset sum = p to start a new subarray.
+
+3. Search direction: If count <= k, try a smaller maximum sum (right = mid - 1); otherwise, increase it (left = mid + 1). Return left as the minimum valid largest sum.
+*/
