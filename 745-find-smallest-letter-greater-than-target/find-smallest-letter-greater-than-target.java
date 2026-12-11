@@ -27,4 +27,25 @@ Find the boundary, not the target: After binary search ends, left points to the 
 
 Handle circular behavior after the loop: If left == letters.length, return letters[0]; otherwise, return letters[left].
 
+
+
+KUNAL SOLUTION:
+class Solution {
+    public char nextGreatestLetter(char[] letters, char target) {
+        int start = 0;
+        int end = letters.length - 1;
+
+        while (start <= end) {
+            int mid = start + (end - start) / 2;
+
+            if (target < letters[mid]) {
+                end = mid - 1;
+            } else {
+                start = mid + 1;
+            }
+        }
+        return letters[start % letters.length];
+    }
+}
+
 */
