@@ -10,9 +10,9 @@
 class Solution {
     public int findInMountainArray(int target, MountainArray mountainArr) {
         int peak = keerthi(mountainArr);
-        int first = binary(mountainArr, 0, peak - 1,target);
+        int first = binary(mountainArr, 0, peak ,target);
         if (first == -1) {
-            int second = binary(mountainArr, peak, mountainArr.length() - 1,target);
+            int second = binary(mountainArr, peak+1, mountainArr.length() - 1,target);
             return second;
         } else {
             return first;
