@@ -19,3 +19,8 @@ class Solution {
         return right;
     }
 }
+/*
+1. Search space: Set left = 1 and right = max(candies) because mid represents candies per child; different piles cannot be combined.
+2. Search direction: Calculate the number of children satisfied using sum += d / mid; if sum >= k, move left = mid + 1 to maximize candies, otherwise move right = mid - 1.
+3. Return value and overflow: Return right because it represents the maximum valid answer (or 0 if impossible), and use long sum to prevent integer overflow.
+*/
