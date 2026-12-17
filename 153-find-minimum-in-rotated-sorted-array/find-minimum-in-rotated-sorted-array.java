@@ -15,5 +15,11 @@ class Solution {
             }
         }
         return nums[left];
+        //return nums[right];
     }
 }
+/*
+1. Search direction: If nums[mid] <= nums[right], the minimum lies at mid or to its left, so use right = mid; otherwise, use left = mid + 1.
+2. Boundary handling: Use right = mid instead of mid - 1 because mid itself could be the minimum; use while(left < right) to avoid an infinite loop.
+3. Return value: When left == right, only the minimum element remains, so return nums[left]; the additional if(mid < right && nums[mid] > nums[mid+1]) condition is unnecessary.
+*/
