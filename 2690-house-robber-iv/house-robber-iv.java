@@ -26,4 +26,6 @@ class Solution {
 1. Search space: left = min(nums) and right = max(nums) because we are searching for the minimum capability, not an index.
 2. Counting: If nums[i] <= mid, increment count and move i += 2 to avoid robbing adjacent houses; otherwise, move i++.
 3. Search direction: If count >= k, use right = mid because mid could be the minimum valid answer; otherwise, use left = mid + 1.
+- At least → >=
+- At most → <=
 */
