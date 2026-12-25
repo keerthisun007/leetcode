@@ -3,3 +3,4 @@ class Solution {
         return (int) Math.sqrt(n);
     }
 }
+//for every odd,the light gets on..(perfect squares)
